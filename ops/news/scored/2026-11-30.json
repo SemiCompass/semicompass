@@ -1,0 +1,60 @@
+{
+ "ranked": [
+  {
+   "title": "PCB不足、28年半ばまで改善見込めず AI需要が急増",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/27/news034.html",
+   "published_on": "2026-11-27",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "PCB不足の長期化の報道。半導体との関係は間接的で、公表の主体も見出しからは不明。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 2,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "NASAの最新宇宙望遠鏡に採用 JX金属の化合物半導体基板",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/27/news061.html",
+   "published_on": "2026-11-27",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c02",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "化合物半導体基板の採用の報道。JX金属は掲載企業にないため、影響は間接的と判断。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 1
+}
