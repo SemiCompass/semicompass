@@ -1,0 +1,1 @@
+{"at": "2026-12-01T18:44:35+09:00", "run_id": "46619387153", "agent": "AG-10", "model": "claude-sonnet-5-5", "input_tokens": 4, "output_tokens": 3235, "cache_write_tokens": 5051, "cache_read_tokens": 0, "cost_usd": 0.044985, "cost_jpy": 6.7478, "status": "ok", "subject": "news-candidates"}
