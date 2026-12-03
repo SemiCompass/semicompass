@@ -1,0 +1,145 @@
+{
+ "ranked": [
+  {
+   "title": "Φ300mm SiCウェーハメイク向け 「DAP8161」「DKL7460」を開発",
+   "url": "https://www.disco.co.jp/jp/news/corp/20261203.html",
+   "published_on": "2026-12-03",
+   "source": "disco-news",
+   "publisher": "ディスコ ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "disco",
+   "reporting_hint": "primary",
+   "id": "c01",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "disco"
+   ],
+   "reason": "掲載企業が自ら発表した新製品の開発。量産開始や顧客採用は見出しからは読み取れない。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 3
+   },
+   "total": 8,
+   "category_full": false
+  },
+  {
+   "title": "キオクシアが3位に返り咲き NANDメーカー世界ランキング",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/03/news036.html",
+   "published_on": "2026-12-03",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "kioxia"
+   ],
+   "reason": "NANDの順位の変動を伝える報道で、前年比20%以上の変化は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "2026年7月期上期 国内半導体商社 業績まとめ",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/03/news042.html",
+   "published_on": "2026-12-03",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c02",
+   "semiconductor_related": true,
+   "category": "earnings",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "商社の業績のまとめ報道で、業績予想の修正には当たらない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "マイコンEOLやCRA対応を一括サポート 「開発に注力」叶えるミラクシア",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/03/news041.html",
+   "published_on": "2026-12-03",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "マイコンの供給終了や規制対応の支援サービスの紹介で、掲載企業の名前は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "「SEMICON Japan 2026」 見どころを探る",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news002.html",
+   "published_on": "2026-12-03",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c08",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "展示会の見どころを紹介する記事で、個別の事実や優先の基準に当たる内容は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 0,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 4,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 3
+}
