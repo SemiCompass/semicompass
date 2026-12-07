@@ -1,0 +1,174 @@
+{
+ "ranked": [
+  {
+   "title": "富士フイルム、先端レジストに180億円 静岡で設備増強",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news019.html",
+   "published_on": "2026-12-07",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c07",
+   "semiconductor_related": true,
+   "category": "investment",
+   "overseas": false,
+   "priority_hit": true,
+   "listed_companies": [],
+   "reason": "静岡で先端レジストに180億円の設備増強。国内増設で100億円以上に当たる。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 2,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました",
+   "url": "https://www.nedo.go.jp/news/press/AA5_101984.html",
+   "published_on": "2026-12-07",
+   "source": "nedo-news",
+   "publisher": "新エネルギー・産業技術総合開発機構（NEDO） ニュース",
+   "kind": "government",
+   "reliability": "high",
+   "company": null,
+   "reporting_hint": "primary",
+   "id": "c01",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "NEDOが先端パッケージの一体開発・評価を公表。量産や採用の言及が見出しになく、点は控えめ。",
+   "reporting": "primary",
+   "score": {
+    "impact": 1,
+    "supply_chain": 2,
+    "novelty": 1,
+    "reliability": 3
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "KABRA!zenの機能を拡充、ウェーハ側研削プロセスの追加と検査機能の大幅強化",
+   "url": "https://www.disco.co.jp/jp/news/corp/20261207_2.html",
+   "published_on": "2026-12-07",
+   "source": "disco-news",
+   "publisher": "ディスコ ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "disco",
+   "reporting_hint": "primary",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "disco"
+   ],
+   "reason": "ディスコが自社製品の機能を拡充。量産開始や標準採用の記載はなく、1社内の進展。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 3
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "レゾナック、JOINT2最終成果を報告 SEMICON JAPANで試作品展示",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news038.html",
+   "published_on": "2026-12-07",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c06",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "resonac"
+   ],
+   "reason": "レゾナックのJOINT2成果報告と試作品展示。量産開始や採用発表は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 2,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "環境負荷を低減した純水リサイクル装置「DWR1723」 定温水供給装置「DTU1555」を開発",
+   "url": "https://www.disco.co.jp/jp/news/corp/20261207_1.html",
+   "published_on": "2026-12-07",
+   "source": "disco-news",
+   "publisher": "ディスコ ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "disco",
+   "reporting_hint": "primary",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "disco"
+   ],
+   "reason": "ディスコの周辺装置の開発発表。量産開始などの記載はなく、影響は限定的。",
+   "reporting": "primary",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 3
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "半導体市場は27年に2.6兆ドルへ Qualcommは日本にロボット拠点",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/05/news005.html",
+   "published_on": "2026-12-05",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c08",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "27年の市場規模見通しと海外企業の日本拠点。前年比の変化率は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 2
+}
