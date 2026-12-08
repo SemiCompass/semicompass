@@ -1,0 +1,199 @@
+{
+ "ranked": [
+  {
+   "title": "半導体装置世界販売額、3四半期連続で過去最高 日本だけ前期比減",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news040.html",
+   "published_on": "2026-12-07",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c12",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "装置販売額が過去最高で日本のみ減。前年比の変化幅は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 2,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 8,
+   "category_full": false
+  },
+  {
+   "title": "縦型GaNでEVが走る 名古屋大ら「世界初」走行実証",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news053.html",
+   "published_on": "2026-12-08",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "縦型GaNの世界初の走行実証だが、掲載企業の関与は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 3,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "製品情報 AI駆動型テストセルを実現する「ACS Edge 4.0」を発表",
+   "url": "https://www.advantest.com/ja/news/2026/20261207_02.html",
+   "published_on": "2026-12-07",
+   "source": "advantest-news",
+   "publisher": "アドバンテスト ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "advantest",
+   "reporting_hint": "primary",
+   "id": "c09",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "advantest"
+   ],
+   "reason": "掲載企業の新製品発表で、量産開始や顧客採用は見出しにない。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 3
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "製品情報 次世代高電力デバイス向けの高度な温度制御を実現するバーンイン・テストシステム「6037」を発表",
+   "url": "https://www.advantest.com/ja/news/2026/20261207.html",
+   "published_on": "2026-12-07",
+   "source": "advantest-news",
+   "publisher": "アドバンテスト ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "advantest",
+   "reporting_hint": "primary",
+   "id": "c10",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "advantest"
+   ],
+   "reason": "掲載企業のバーンイン装置の発表で、採用や量産の記載はない。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 3
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "チップワンストップはArrowに 評価ボードをオンライン上で遠隔操作できるサービスも",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/08/news043.html",
+   "published_on": "2026-12-08",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c05",
+   "semiconductor_related": true,
+   "category": "m_and_a",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "部品商社の再編とみられるが、掲載企業は当事者でなく詳細も不明。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "半導体中で2種類の長寿命スピンモードを同時生成",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news020.html",
+   "published_on": "2026-12-07",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c13",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "スピンモードの基礎研究で、日本企業への影響が見出しから読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 0,
+    "supply_chain": 0,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 3,
+   "category_full": false
+  }
+ ],
+ "observed": [
+  {
+   "title": "ヒューマノイド1台にGaNは最大650個 中国に追い風か",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/07/news047.html",
+   "published_on": "2026-12-08",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c07",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "ヒューマノイド向けGaN需要の見方で、「追い風か」と推測を含む。",
+   "reporting": "speculative",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 1
+   },
+   "total": 4
+  }
+ ],
+ "excluded": 6
+}
