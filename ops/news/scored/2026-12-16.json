@@ -1,125 +1,65 @@
 {
  "ranked": [
   {
-   "title": "ルネサスとシャープ、亀山第2工場の売買契約を締結し、協業の検討も開始",
-   "url": "https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring",
-   "published_on": "2026-12-15",
-   "source": "renesas-press",
-   "publisher": "ルネサス エレクトロニクス プレスルーム",
-   "kind": "company",
-   "reliability": "high",
-   "company": "renesas-electronics",
-   "reporting_hint": "primary",
-   "id": "c01",
-   "semiconductor_related": true,
-   "category": "m_and_a",
-   "overseas": false,
-   "priority_hit": true,
-   "listed_companies": [
-    "renesas-electronics"
-   ],
-   "reason": "掲載企業が当事者の工場取得契約と協業検討の開始で、M&Aの基準に当たる。",
-   "reporting": "primary",
-   "score": {
-    "impact": 3,
-    "supply_chain": 2,
-    "novelty": 2,
-    "reliability": 3
-   },
-   "total": 10,
-   "category_full": false
-  },
-  {
-   "title": "ルネサスがシャープ亀山第2工場買収 「世界の亀山」、パワー半導体の生産拠点に",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html",
-   "published_on": "2026-12-15",
+   "title": "極薄電源をパッケージに内蔵 レゾナックの次世代構想「RePLIC」",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news054.html",
+   "published_on": "2026-12-16",
    "source": "eetimes-japan",
    "publisher": "EE Times Japan（ITmedia）",
    "kind": "press",
    "reliability": "medium",
    "company": null,
    "reporting_hint": "press",
-   "id": "c07",
+   "id": "c05",
    "semiconductor_related": true,
-   "category": "m_and_a",
+   "category": "technology",
    "overseas": false,
-   "priority_hit": true,
+   "priority_hit": false,
    "listed_companies": [
-    "renesas-electronics"
+    "resonac"
    ],
-   "reason": "c01の発表を伝える報道で、新しい事実は小さい。M&Aの基準に当たる。",
+   "reason": "レゾナックの次世代構想の報道で、量産開始や採用の発表ではない。",
    "reporting": "press",
    "score": {
-    "impact": 3,
+    "impact": 2,
     "supply_chain": 2,
-    "novelty": 1,
+    "novelty": 2,
     "reliability": 2
    },
    "total": 8,
    "category_full": false
   },
   {
-   "title": "荏原製作所、タタと協業 インドの半導体産業構築へ",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news023.html",
-   "published_on": "2026-12-15",
+   "title": "ST、シリコンフォトニクスの設計／開発力を強化 PICadvancedを買収へ",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news084.html",
+   "published_on": "2026-12-16",
    "source": "eetimes-japan",
    "publisher": "EE Times Japan（ITmedia）",
    "kind": "press",
    "reliability": "medium",
    "company": null,
    "reporting_hint": "press",
-   "id": "c12",
+   "id": "c03",
    "semiconductor_related": true,
    "category": "m_and_a",
    "overseas": true,
-   "priority_hit": true,
-   "listed_companies": [
-    "ebara"
-   ],
-   "reason": "掲載企業が当事者の海外企業との協業で、提携の基準に当たる。",
-   "reporting": "press",
-   "score": {
-    "impact": 2,
-    "supply_chain": 1,
-    "novelty": 2,
-    "reliability": 2
-   },
-   "total": 7,
-   "category_full": false
-  },
-  {
-   "title": "ソニーがCIS向け新CoW積層技術、センサーウエハー裏面に複数ロジックチップ集積",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news081.html",
-   "published_on": "2026-12-15",
-   "source": "eetimes-japan",
-   "publisher": "EE Times Japan（ITmedia）",
-   "kind": "press",
-   "reliability": "medium",
-   "company": null,
-   "reporting_hint": "press",
-   "id": "c06",
-   "semiconductor_related": true,
-   "category": "technology",
-   "overseas": false,
    "priority_hit": false,
-   "listed_companies": [
-    "sony"
-   ],
-   "reason": "掲載企業の新しい積層技術の報道だが、量産や採用の発表は読み取れない。",
+   "listed_companies": [],
+   "reason": "海外企業同士の買収で、掲載企業は当事者ではなく日本への影響は間接的。",
    "reporting": "press",
    "score": {
-    "impact": 2,
+    "impact": 1,
     "supply_chain": 1,
-    "novelty": 2,
+    "novelty": 3,
     "reliability": 2
    },
    "total": 7,
    "category_full": false
   },
   {
-   "title": "「小型化」が強み 住友化学が開発中の光電融合向け新材料「KNN」とは？",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news038.html",
-   "published_on": "2026-12-15",
+   "title": "Infineonの次世代車載マイコン、CPU性能は競合比最大1.7倍",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news044.html",
+   "published_on": "2026-12-16",
    "source": "eetimes-japan",
    "publisher": "EE Times Japan（ITmedia）",
    "kind": "press",
@@ -129,10 +69,64 @@
    "id": "c09",
    "semiconductor_related": true,
    "category": "technology",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "海外企業の車載マイコンの性能比較で、採用や量産開始の発表ではない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "貴金属に頼らない次世代メモリへ 身近な磁石で白金並みのスピン流生成効率を実現",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news046.html",
+   "published_on": "2026-12-16",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c07",
+   "semiconductor_related": true,
+   "category": "technology",
    "overseas": false,
    "priority_hit": false,
    "listed_companies": [],
-   "reason": "掲載外の企業が開発中の材料の解説で、量産や採用の発表ではない。",
+   "reason": "次世代メモリ向けの研究成果で、掲載企業の関与は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "プロンプトで新たな半導体材料を発見する時代へ 英新興に集まる期待",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news071.html",
+   "published_on": "2026-12-16",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "英新興による材料探索の話で、掲載企業との関わりは見出しにない。",
    "reporting": "press",
    "score": {
     "impact": 1,
@@ -144,62 +138,33 @@
    "category_full": false
   },
   {
-   "title": "投資家の皆様へ 2026年度第3四半期 決算発表は1月27日（水）15:30の予定です",
-   "url": "https://www.advantest.com/ja/investors/ir-calendar/",
-   "published_on": "2026-12-15",
-   "source": "advantest-news",
-   "publisher": "アドバンテスト ニュース",
-   "kind": "company",
-   "reliability": "high",
-   "company": "advantest",
-   "reporting_hint": "primary",
-   "id": "c05",
-   "semiconductor_related": true,
-   "category": "earnings",
-   "overseas": false,
-   "priority_hit": false,
-   "listed_companies": [
-    "advantest"
-   ],
-   "reason": "決算発表日の案内のみで、業績予想の修正ではない。",
-   "reporting": "primary",
-   "score": {
-    "impact": 1,
-    "supply_chain": 0,
-    "novelty": 0,
-    "reliability": 3
-   },
-   "total": 4,
-   "category_full": false
-  }
- ],
- "observed": [
-  {
-   "title": "メモリ不足の緩和は2027年後半か WSTS秋季予測とNVIDIAを巡るリスク",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news047.html",
-   "published_on": "2026-12-15",
+   "title": "世界半導体市場、NVIDIAやSamsungら上位4社で約6割 Omdia調査",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news053.html",
+   "published_on": "2026-12-16",
    "source": "eetimes-japan",
    "publisher": "EE Times Japan（ITmedia）",
    "kind": "press",
    "reliability": "medium",
    "company": null,
    "reporting_hint": "press",
-   "id": "c08",
+   "id": "c06",
    "semiconductor_related": true,
    "category": "supply_demand",
    "overseas": true,
    "priority_hit": false,
    "listed_companies": [],
-   "reason": "メモリ不足の緩和時期の見通しで、統計の大きな変化は読み取れない。",
-   "reporting": "speculative",
+   "reason": "市場の上位4社の占有率の調査で、前年比の大きな変化は読み取れない。",
+   "reporting": "press",
    "score": {
     "impact": 1,
-    "supply_chain": 3,
+    "supply_chain": 1,
     "novelty": 1,
-    "reliability": 1
+    "reliability": 2
    },
-   "total": 6
+   "total": 5,
+   "category_full": false
   }
  ],
- "excluded": 5
+ "observed": [],
+ "excluded": 4
 }
