@@ -1,0 +1,118 @@
+{
+ "ranked": [
+  {
+   "title": "Micron、Apple向けに米国初のLPDDR5X生産へ 85億米ドル規模の契約",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news046.html",
+   "published_on": "2026-12-17",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "海外メモリ生産の契約報道。日本企業への直接の影響は見出しから不明で、基準にも当たらない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 2,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "ソニーの独自LOFICセンサー技術に迫る 「世界最小」画素でDR 109dB",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news016.html",
+   "published_on": "2026-12-17",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c05",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "sony"
+   ],
+   "reason": "掲載企業のセンサー技術の解説記事。量産や顧客採用の発表は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "先端半導体をより速く、省電力に 鍵はゲート電極の酸素量",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news028.html",
+   "published_on": "2026-12-17",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "ゲート電極の技術解説。量産や採用の発表ではなく、業界への間接的な影響にとどまる。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "オキサイド ソニー半導体発新興と超小型レーザーで連携",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news101.html",
+   "published_on": "2026-12-16",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c07",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "sony"
+   ],
+   "reason": "新興企業による超小型レーザーでの連携報道。掲載企業が当事者かは不明で、基準に当たらない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 3
+}
