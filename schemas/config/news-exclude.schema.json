@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/config/news-exclude.schema.json",
+  "title": "config/news-exclude.yaml",
+  "description": "データ定義書（第1段階）7.3。ニュースの一覧から外した記事（運用ルール書3.4）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "items"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "excluded_at"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "excluded_at": { "type": "string", "format": "date" },
+          "reason": { "type": "string", "maxLength": 40 }
+        }
+      }
+    }
+  }
+}

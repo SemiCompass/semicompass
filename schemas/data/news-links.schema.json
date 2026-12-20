@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/data/news-links.schema.json",
+  "title": "data/auto/news-links/{yyyy}-{mm}.yaml",
+  "description": "データ定義書（第1段階）5.9（D09）。ニュースの一覧。J02だけが書く。本文・要約・画像は持たない。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "items"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "title", "source", "published_at", "fetched_at"],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "title": { "type": "string", "minLength": 1, "maxLength": 200, "description": "元記事の見出し。RSSのまま変えない。" },
+          "source": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "config/news-links.yaml の sources の id（V-26）。" },
+          "published_at": { "type": "string", "format": "date-time" },
+          "fetched_at": { "type": "string", "format": "date" },
+          "companies": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+            "description": "企業タグ（企業マスタの slug）。"
+          }
+        }
+      }
+    }
+  }
+}

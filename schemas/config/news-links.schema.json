@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schemas/config/news-links.schema.json",
+  "title": "config/news-links.yaml",
+  "description": "データ定義書（第1段階）7.3。ニュースの媒体、記事を選ぶ語、件数の上限（2026年12月、リンクの一覧への変更）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "daily_limit", "keywords", "exclude_keywords", "sources"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "daily_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "1日に足す件数の上限（運用ルール書3.3）。"
+    },
+    "keywords": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "description": "見出しに1つでも含めば選ぶ語（運用ルール書3.2）。企業マスタの名前は自動で加えるため、ここには書かない。"
+    },
+    "exclude_keywords": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "description": "見出しに含めば選ばない語（運用ルール書3.2）。"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "kind", "feed_url", "site_url", "link_terms"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "一覧に出す媒体名。" },
+          "kind": { "enum": ["press"] },
+          "feed_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "site_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+          "link_terms": { "type": "string", "minLength": 1, "maxLength": 300, "description": "媒体のリンクの条件の要約と、確かめた日（運用ルール書3.1）。" }
+        }
+      }
+    }
+  }
+}
