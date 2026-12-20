@@ -50,6 +50,9 @@ def announcement(url):
 def auto_with_announcement(slug, url):
     data = json.loads((ROOT / "data" / "auto" / f"{slug}.json").read_text(encoding="utf-8"))
     data["announcements"] = [announcement(url)]
+    # 見本の IR重要ポイントの期（2026年9月末）を、業績から除く。J01 が実際の業績を取り込んでも、
+    # 「グラフはまだこの期を含まない」場面（FR-307 の注記）を保つため
+    data["financials"] = [f for f in data.get("financials", []) if f.get("period_end") != "2026-09-30"]
     return json.dumps(data, ensure_ascii=False)
 
 
