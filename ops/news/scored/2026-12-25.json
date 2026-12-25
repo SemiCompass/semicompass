@@ -1,0 +1,201 @@
+{
+ "ranked": [
+  {
+   "title": "アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業",
+   "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+   "published_on": "2026-12-24",
+   "source": "renesas-press",
+   "publisher": "ルネサス エレクトロニクス プレスルーム",
+   "kind": "company",
+   "reliability": "high",
+   "company": "renesas-electronics",
+   "reporting_hint": "primary",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "m_and_a",
+   "overseas": false,
+   "priority_hit": true,
+   "listed_companies": [
+    "renesas-electronics"
+   ],
+   "reason": "ルネサスが当事者となる協業の発表で、提携の基準に当たる。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 3
+   },
+   "total": 8,
+   "category_full": false
+  },
+  {
+   "title": "東京エレクトロンと高エネルギー加速器研究機構、自由電子レーザーを活用した研究基盤と半導体製造分野への応用に向けた覚書を締結",
+   "url": "https://www.tel.co.jp/news/topics/2026/20261224_001.html",
+   "published_on": "2026-12-24",
+   "source": "tel-news",
+   "publisher": "東京エレクトロン ニュース",
+   "kind": "company",
+   "reliability": "high",
+   "company": "tokyo-electron",
+   "reporting_hint": "primary",
+   "id": "c02",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "tokyo-electron"
+   ],
+   "reason": "東京エレクトロンの覚書の発表だが、量産や採用の発表ではない。",
+   "reporting": "primary",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 3
+   },
+   "total": 8,
+   "category_full": false
+  },
+  {
+   "title": "レゾナックの2026年を振り返る 後工程で業績躍進、パッケージ内蔵電源",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news060.html",
+   "published_on": "2026-12-24",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c06",
+   "semiconductor_related": true,
+   "category": "earnings",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "resonac"
+   ],
+   "reason": "レゾナックの1年の振り返りで、業績予想の修正は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 2,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 7,
+   "category_full": false
+  },
+  {
+   "title": "酸化ガリウムで電子が2倍「重くなる」 次世代パワー半導体に新知見",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news042.html",
+   "published_on": "2026-12-25",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c01",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "酸化ガリウムの研究知見の報道で、業界への間接的な影響にとどまる。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "1000億ドル超の大型買収から国内再編まで 2026年の半導体M&A動向",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news075.html",
+   "published_on": "2026-12-24",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c04",
+   "semiconductor_related": true,
+   "category": "m_and_a",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "年間のM&A動向の総括で、掲載企業の個別の当事者は読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 2,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "1000層超の3D NANDへ 高耐圧と小型化を両立するFinFET",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news042.html",
+   "published_on": "2026-12-24",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c08",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "3D NAND向けの技術解説で、量産開始や採用の発表ではない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "2026年の半導体業界を振り返る――電子版2026年12月号",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/24/news028.html",
+   "published_on": "2026-12-24",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c09",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "年間の振り返りの記事で、新しい事実は見出しから読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 0,
+    "reliability": 2
+   },
+   "total": 4,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 2
+}
