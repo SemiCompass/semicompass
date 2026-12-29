@@ -1,0 +1,143 @@
+{
+ "ranked": [
+  {
+   "title": "イメージセンサー世界首位が迎えた転換点 ソニーセミコンの2026年を振り返る",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news014.html",
+   "published_on": "2026-12-28",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c05",
+   "semiconductor_related": true,
+   "category": "technology",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [
+    "sony"
+   ],
+   "reason": "掲載企業の1年の振り返りで、新たな発表は見出しから読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 2,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "エレファンテックがFPC製造に幕 AIサーバ向け装置／材料に完全集中",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news103.html",
+   "published_on": "2026-12-28",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c06",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "1社の事業方針の転換で、掲載企業への直接の影響は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 2,
+    "reliability": 2
+   },
+   "total": 6,
+   "category_full": false
+  },
+  {
+   "title": "数年後に「半導体氷河期」到来？ テラファブは装置・材料メーカーの救世主となるのか",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news037.html",
+   "published_on": "2026-12-28",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c02",
+   "semiconductor_related": true,
+   "category": "investment",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "装置・材料メーカーへの影響を論じる解説で、具体的な発表は見出しにない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "Micronの業績、利益額は5四半期連続、利益率は4四半期連続で過去最高を更新",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news029.html",
+   "published_on": "2026-12-28",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c03",
+   "semiconductor_related": true,
+   "category": "earnings",
+   "overseas": true,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "海外メモリ企業の通常の決算報道で、業績予想の修正ではない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 1,
+    "reliability": 2
+   },
+   "total": 5,
+   "category_full": false
+  },
+  {
+   "title": "メモリ特需、中国猛追、業界再編――記事ランキングで振り返る2026年",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news053.html",
+   "published_on": "2026-12-28",
+   "source": "eetimes-japan",
+   "publisher": "EE Times Japan（ITmedia）",
+   "kind": "press",
+   "reliability": "medium",
+   "company": null,
+   "reporting_hint": "press",
+   "id": "c01",
+   "semiconductor_related": true,
+   "category": "supply_demand",
+   "overseas": false,
+   "priority_hit": false,
+   "listed_companies": [],
+   "reason": "年間の振り返り記事で、新しい事実は見出しからは読み取れない。",
+   "reporting": "press",
+   "score": {
+    "impact": 1,
+    "supply_chain": 1,
+    "novelty": 0,
+    "reliability": 2
+   },
+   "total": 4,
+   "category_full": false
+  }
+ ],
+ "observed": [],
+ "excluded": 1
+}
